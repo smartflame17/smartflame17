@@ -5,7 +5,7 @@
 
   <div align="center">
   - 👋 Hi, I’m @smartflame17 <br>
-  - 👀 I’m interested in Game Development <br>
+  - 👀 I’m interested in Graphics Programming, Game Development <br>
   - 🌱 I’m currently an CS undergraduate at Sogang University
   </div>
 
